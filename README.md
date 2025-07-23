@@ -1,4 +1,4 @@
-"# Learning-QA-Manual-Automation-" 
+## Learning-QA-Manual-Automation-
 
 Here is my journey and documentations from CS major on learning all about QA. Starting from fundamental things such as software testing and focused on QA. All informations here came from internet surfing and can be false. However, this just all the information gathered from me to learn QA and prepare for job apply on QA and related field.
 
