@@ -52,3 +52,22 @@ SQA objectives:
 Difference between <b>Software Quality (SQ)</b> & <b>QA</b>:
 <b>Quality Control</b> is a set of activities carried out with the main objective of withholding products from shipment if they do not qualify. In contrast, <b>Quality Assurance</b> is meant to minimize the costs of quality by introducing a variety of activities through-out the development and maintenance process in order to prevent the causes of errors, detect them, and correct them in the early stages of development. As a result, quality assurance substantially reduces the rates of non-qualifying products.
 
+# <b>Software Development Life Cycle (SDLC) </b>
+Software is set of instructions or programs documented to perform particular task, which can be categorized into two types:
+
+<h3>System Software:</h3>
+Provides interface to the system components like Booting, BIOS, All OS.
+
+<h3>Application Software:</h3>
+
+The software which performs operations or functionalities based on use inputs. Generally, application software developed based on user business needs. Application software devided into two types:
+
+<b>Product Base:</b>
+Developed based on STANDARD requirements. This product is developed for all worldwide users and who is related to a specific product can buy this software from the product development company.
+
+e.g: Team viewer, Skype, etc.
+
+<b>Project-Based:</b>
+Developed based on specific client requirement. After developing this application it will be delivered to the client.
+
+e.g: Banking, Insurance, etc.
